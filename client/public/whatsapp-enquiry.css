@@ -37,12 +37,30 @@
 .action-button:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 .action-button--dark { background: #202827; color: #fff; }
 .action-button--dark:hover { background: #0b4542; border-color: rgba(255,255,255,.55); color: #fff; }
-.action-button--light { background: rgba(8,44,43,.9); color: #fff; }
-.action-button--light:hover { background: #0b4542; border-color: rgba(255,255,255,.6); color: #fff; }
-.action-button--footer { min-height: 42px; padding: 0 16px; background: rgba(11,69,66,.45); color: #fff; }
-.action-button--footer:hover { background: #0b4542; color: #fff; }
+.action-button--light { background: rgba(8,44,43,.9); color: #f1d78f; }
+.action-button--light:hover { background: rgba(212,173,84,.17); border-color: rgba(240,213,141,.8); color: #fff; }
+.action-button--footer { min-height: 52px; padding: 0 18px; background: rgba(11,69,66,.4); color: #d4ad54; }
+.action-button--footer:hover { background: #0b4542; color: #f1d78f; }
+.vd-footer__group .action-button--footer {
+  display: flex;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 52px;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 12px 0;
+  padding: 0 18px;
+  border: 1px solid rgba(255,255,255,.34);
+  background: rgba(11,69,66,.42);
+  color: #d4ad54;
+  text-align: left;
+}
+.vd-footer__group .action-button--footer:hover {
+  background: #0b4542;
+  color: #f1d78f;
+}
 
-/* Keep the original brand positions ready for the replacement logo asset. */
+/* Keep the original brand positions ready for a replacement logo asset. */
 .brand-pending { display: block; flex: 0 0 auto; }
 .brand-space { display: block; width: 100%; aspect-ratio: 671 / 226; }
 .vd-footer__brand-space { width: 180px; }
@@ -50,5 +68,6 @@
 @media (max-width: 700px) {
   .whatsapp-enquiry { right: 20px; bottom: 20px; min-height: 46px; padding: 0 14px; font-size: 11px; }
   .whatsapp-enquiry svg { width: 18px; height: 18px; }
+  .vd-footer__group .action-button--footer { min-height: 52px; }
 }
 @media (prefers-reduced-motion: reduce) { .whatsapp-enquiry { transition: none; } }

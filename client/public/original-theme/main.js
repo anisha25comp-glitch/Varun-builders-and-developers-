@@ -139,7 +139,7 @@
   const heroCopy=$('.hero-copy');
   const heroDescription=$('.hero-description');
   const heroShade=$('.hero-shade');
-  const latestProject=$('.latest-project');
+  const heroActions=$('.hero-actions');
   const teamTrack=$('.team-track');
 
   function onScroll(){
@@ -158,9 +158,9 @@
         if(p>.01){ heroDescription.style.transform=`translate3d(0,${-p*36}px,0)`; heroDescription.style.opacity=String(Math.max(0,1-p*.82)); }
         else { heroDescription.style.removeProperty('transform'); heroDescription.style.removeProperty('opacity'); }
       }
-      if(latestProject){
-        if(p>.01){ latestProject.style.opacity=String(Math.max(0,1-p*.65)); }
-        else { latestProject.style.removeProperty('opacity'); }
+      if(heroActions){
+        if(p>.01){ heroActions.style.opacity=String(Math.max(0,1-p*.65)); }
+        else { heroActions.style.removeProperty('opacity'); }
       }
       if(heroShade){ heroShade.style.background=`linear-gradient(180deg,rgba(8,12,12,${.58+p*.12}) 0%,rgba(8,12,12,${.24+p*.12}) 37%,rgba(8,12,12,${.37+p*.15}) 62%,rgba(8,12,12,${.73+p*.16}) 100%),linear-gradient(90deg,rgba(5,8,8,.28),rgba(5,8,8,.02) 62%,rgba(5,8,8,.2))`; }
       hero.classList.toggle('is-scrolling',p>.02);
@@ -253,25 +253,22 @@
 (() => {
   const hero = document.querySelector('.hero');
   const description = document.querySelector('.hero-description');
-  const card = document.querySelector('.latest-project');
+  const actions = document.querySelector('.hero-actions');
   const heroCopy = document.querySelector('.hero-copy');
   const lineMiddle = document.querySelector('.hero-line--middle');
   const lineVertical = document.querySelector('.hero-line--vertical');
   const GAP = 25;
 
   const alignHeroLowerBlocks = () => {
-    if (!hero || !description || !card) return;
+    if (!hero || !description || !actions) return;
 
     hero.classList.remove('hero-lower-aligned');
-    card.style.top = '';
+    actions.style.top = '';
 
     if (window.innerWidth > 1000) {
-      // Desktop: description and card are independently bottom-anchored at a
-      // fixed 25px via CSS. The divider line and title bottom-offset are
-      // derived here from whichever of description/card is actually taller,
-      // so a longer description (edited via the CMS) never collides with
-      // the line or the title above it.
-      const rowHeight = Math.max(description.offsetHeight, card.offsetHeight);
+      // Desktop: the description and action dock are bottom-anchored via CSS.
+      // Place the divider/title above the taller block so neither can collide.
+      const rowHeight = Math.max(description.offsetHeight, actions.offsetHeight);
       const lineOffset = GAP + rowHeight + GAP;
       const titleOffset = lineOffset + GAP;
       if (lineMiddle) lineMiddle.style.top = `calc(100% - ${lineOffset}px)`;
@@ -280,7 +277,7 @@
       return;
     }
 
-    // Mobile/tablet: description and card sit side-by-side, independently
+    // Mobile/tablet: description and action dock sit side-by-side
     // bottom-anchored via CSS (see responsive.css's "V3 FINAL MOBILE HERO
     // LOWER ROW" block) — no JS positioning needed, just clear any desktop
     // inline overrides.
