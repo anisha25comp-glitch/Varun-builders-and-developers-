@@ -178,34 +178,6 @@
   addEventListener('resize', animateProjectStack, {passive:true});
   addEventListener('load', animateProjectStack, {once:true});
 
-  // Mobile hero guide geometry: keep both lines safely below the title.
-  const heroMiddleLine=$('.hero-line--middle');
-  const heroVerticalLine=$('.hero-line--vertical');
-  const heroTitle=$('.hero-title');
-  function placeMobileHeroGuides(){
-    if(!hero || !heroTitle || !heroMiddleLine || !heroVerticalLine) return;
-    if(window.innerWidth<=700){
-      const heroRect=hero.getBoundingClientRect();
-      const titleRect=heroTitle.getBoundingClientRect();
-      const lineTop=Math.round(titleRect.bottom-heroRect.top+38);
-      heroMiddleLine.style.top=lineTop+'px';
-      heroVerticalLine.style.top=lineTop+'px';
-      heroVerticalLine.style.bottom='0';
-      heroVerticalLine.style.height='auto';
-    } else {
-      heroMiddleLine.style.removeProperty('top');
-      heroVerticalLine.style.removeProperty('top');
-      heroVerticalLine.style.removeProperty('bottom');
-      heroVerticalLine.style.removeProperty('height');
-    }
-  }
-  placeMobileHeroGuides();
-  window.addEventListener('resize',placeMobileHeroGuides,{passive:true});
-  window.addEventListener('load',()=>{
-    placeMobileHeroGuides();
-    if(document.fonts?.ready) document.fonts.ready.then(placeMobileHeroGuides);
-  });
-
   // Our Team carousel — three visible on desktop, two on tablet, one-plus on mobile.
   const teamViewport=$('.team-viewport');
   const teamPrev=$('#teamPrev');
@@ -255,8 +227,6 @@
   const description = document.querySelector('.hero-description');
   const actions = document.querySelector('.hero-actions');
   const heroCopy = document.querySelector('.hero-copy');
-  const lineMiddle = document.querySelector('.hero-line--middle');
-  const lineVertical = document.querySelector('.hero-line--vertical');
   const GAP = 25;
 
   const alignHeroLowerBlocks = () => {
@@ -266,14 +236,12 @@
     actions.style.top = '';
 
     if (window.innerWidth > 1000) {
-      // Desktop: the description and action dock are bottom-anchored via CSS.
-      // Place the divider/title above the taller block so neither can collide.
+      // Desktop: align the headline above the relocated description/action row.
       const rowHeight = Math.max(description.offsetHeight, actions.offsetHeight);
-      const lineOffset = GAP + rowHeight + GAP;
-      const titleOffset = lineOffset + GAP;
-      if (lineMiddle) lineMiddle.style.top = `calc(100% - ${lineOffset}px)`;
-      if (lineVertical) lineVertical.style.top = `calc(100% - ${lineOffset}px)`;
-      if (heroCopy) heroCopy.style.bottom = `${titleOffset}px`;
+      const descriptionBottom = Number.parseFloat(getComputedStyle(description).bottom) || 0;
+      const actionsBottom = Number.parseFloat(getComputedStyle(actions).bottom) || 0;
+      const lowerRowBottom = Math.max(descriptionBottom, actionsBottom);
+      if (heroCopy) heroCopy.style.bottom = `${lowerRowBottom + rowHeight + GAP}px`;
       return;
     }
 
@@ -282,8 +250,6 @@
     // LOWER ROW" block) — no JS positioning needed, just clear any desktop
     // inline overrides.
     if (heroCopy) heroCopy.style.bottom = '';
-    if (lineMiddle) lineMiddle.style.top = '';
-    if (lineVertical) lineVertical.style.top = '';
   };
 
   const scheduleAlignment = () => requestAnimationFrame(() => requestAnimationFrame(alignHeroLowerBlocks));

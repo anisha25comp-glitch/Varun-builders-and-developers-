@@ -174,10 +174,17 @@ body.ready .hero-actions { animation: heroFadeUp .8s cubic-bezier(.2,.75,.25,1) 
 /* High-contrast headline over changing carousel photography. */
 .hero .hero-title { color: #fff !important; text-shadow: 0 2px 24px rgba(0,0,0,.28); }
 .hero .hero-title em { color: #d4ad54 !important; }
-.hero .hero-description, .hero .hero-description p, .hero .hero-description a { color: #fff !important; }
+.hero .hero-description p { color: #fff !important; }
+.hero .hero-description a { color: #f1d78f !important; }
+.hero .hero-description a:hover { color: #fff !important; }
+.hero-description { bottom: 92px !important; }
 
 @media (max-width:1000px) and (min-width:701px) {
   .hero-actions { right: var(--pad); bottom: 92px; width: min(420px,42vw); }
+}
+
+@media (min-width:701px) and (max-height:700px) {
+  .hero-scroll-shell .hero { min-height: 0; }
 }
 
 @media (max-width:700px) {
@@ -205,7 +212,21 @@ body.ready .hero-actions { animation: heroFadeUp .8s cubic-bezier(.2,.75,.25,1) 
     font-size: clamp(9px,2.8vw,11px);
     letter-spacing: .02em;
   }
-  .hero-description { bottom: max(20px,calc(100% - 100svh + 20px)) !important; }
+  .hero-description {
+    top: calc(23% + 250px) !important;
+    bottom: auto !important;
+    width: calc(50vw - 40px) !important;
+  }
+  .hero-description p { max-width: 100% !important; }
+  .hero-description .hero-text-link {
+    display: flex;
+    width: 100%;
+    min-height: 38px;
+    margin-top: 18px;
+    padding: 0 8px;
+    font-size: clamp(9px,2.8vw,11px);
+    letter-spacing: .02em;
+  }
   .home-photo-interlude { padding-top: 34px; }
   .home-photo-interlude__frame { width: calc(100% - 40px); aspect-ratio: 1.18; }
   .home-photo-interlude__caption { left: 22px; bottom: 24px; font-size: clamp(32px,9vw,55px); }
@@ -218,6 +239,11 @@ body.ready .hero-actions { animation: heroFadeUp .8s cubic-bezier(.2,.75,.25,1) 
   .home-values__statement p { font-size: 14px; }
   .home-values__principles { grid-template-columns: 1fr; gap: 12px; margin-top: 24px; padding-top: 16px; }
   .home-values__principles p + p { border-left: 0; padding-left: 0; }
+}
+
+@media (max-width:700px) and (max-height:700px) {
+  .hero .hero-copy { top: calc(10% + 70px) !important; }
+  .hero .hero-description { top: calc(10% + 220px) !important; }
 }
 
 @media (prefers-reduced-motion: reduce) {
