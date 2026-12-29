@@ -1,24 +1,151 @@
 <!doctype html>
 <html lang="en">
-
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-    <title>Varun Builders &amp; Developers</title>
-    <!-- THIS IS THE START OF A COMMENT BLOCK, BLOCK TO BE DELETED: Google Fonts here, example:
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="Varun Builders & Developers is a Badlapur property developer focused on quality construction, thoughtful planning, practical layouts and lasting value." />
+    <meta name="keywords" content="Varun Builders and Developers, Badlapur property developer, Badlapur homes, Varun Hill Crest, Varun Vista, Varun Enclave" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Varun Builders & Developers" />
+    <meta property="og:title" content="Varun Builders & Developers | Badlapur" />
+    <meta property="og:description" content="Building dreams. Creating landmarks. Delivering trust in Badlapur, Maharashtra." />
+    <meta name="twitter:card" content="summary" />
+    <title>Varun Builders &amp; Developers | Badlapur</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    THIS IS THE END OF A COMMENT BLOCK, BLOCK TO BE DELETED -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/index.css" />
   </head>
-
   <body>
-    <div id="root"></div>
-    <script src="/api/platform/config.js"></script>
-    <script type="module" src="/src/main.tsx"></script>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Varun Builders & Developers home">
+          <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 39 24 8l19 31M10 39h28M17 39V27h14v12M21 27v12m6-12v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" /></svg>
+          <span class="brand-word"><strong>VARUN</strong><small>BUILDERS &amp; DEVELOPERS</small></span>
+        </a>
+        <details class="menu">
+          <summary><span>Menu</span><i aria-hidden="true"><b></b><b></b></i></summary>
+          <nav class="menu-panel" aria-label="Main navigation">
+            <a href="#top"><span>01</span>Home</a>
+            <a href="#projects"><span>02</span>Projects</a>
+            <a href="#approach"><span>03</span>About us</a>
+            <a href="#contact"><span>04</span>Contact us</a>
+            <a href="tel:+919004659331"><span>05</span>+91 90046 59331</a>
+          </nav>
+        </details>
+      </div>
+    </header>
 
+    <main id="top">
+      <section class="intro wrap" aria-labelledby="intro-title">
+        <p class="eyebrow">// Varun Builders &amp; Developers</p>
+        <div class="intro-grid">
+          <h1 id="intro-title">Building dreams.<br /><em>Creating landmarks.</em><br />Delivering trust.</h1>
+          <div class="intro-copy">
+            <p>At Varun Builders &amp; Developers, we believe a home is more than four walls. It is where dreams begin, families grow and memories are made.</p>
+            <p>Based in Badlapur, Maharashtra, we create residential spaces shaped by quality construction, thoughtful planning and lasting value.</p>
+          </div>
+        </div>
+        <div class="intro-bottom"><span>BADLAPUR, MAHARASHTRA</span><span>YOUR DREAM HOME. OUR COMMITMENT.</span></div>
+      </section>
+
+      <section class="projects wrap" id="projects" aria-labelledby="projects-title">
+        <div class="section-rule"></div>
+        <div class="section-intro animate-on-scroll">
+          <div><p class="eyebrow">// Featured Projects</p><h2 id="projects-title">Homes with a sense<br />of <em>belonging.</em></h2></div>
+          <p>A portfolio of completed and current developments from Varun Builders &amp; Developers—each shaped around practical living, comfortable spaces and the Badlapur community.</p>
+        </div>
+
+        <div class="project-group-heading animate-on-scroll"><span>01</span><h3>Completed &amp; handed over</h3></div>
+        <div class="project-cards">
+          <article class="project-card animate-on-scroll">
+            <img src="/images/legacy-01.webp" alt="Original portfolio photograph of a residential building" loading="lazy" />
+            <div class="project-shade"></div><span class="project-label">COMPLETED · BADLAPUR</span>
+            <div class="project-overlay"><h3>Varun Park</h3><p>A completed project in Badlapur.</p><span class="project-status">Completed &amp; handed over</span></div>
+          </article>
+          <article class="project-card project-card-right animate-on-scroll">
+            <img src="/images/legacy-02.webp" alt="Original portfolio photograph of a building exterior" loading="lazy" />
+            <div class="project-shade"></div><span class="project-label">COMPLETED · BADLAPUR</span>
+            <div class="project-overlay"><h3>Varun Arcade</h3><p>A completed development in Badlapur.</p><span class="project-status">Completed &amp; handed over</span></div>
+          </article>
+          <article class="project-card animate-on-scroll">
+            <img src="/images/legacy-03.webp" alt="Original portfolio photograph of a commercial building" loading="lazy" />
+            <div class="project-shade"></div><span class="project-label">COMPLETED · BADLAPUR WEST</span>
+            <div class="project-overlay"><h3>Varun Pride</h3><p>A completed development in Badlapur West.</p><span class="project-status">Completed &amp; handed over</span></div>
+          </article>
+          <article class="project-card project-card-right animate-on-scroll">
+            <img src="/images/legacy-04.webp" alt="Original portfolio photograph of a residential community" loading="lazy" />
+            <div class="project-shade"></div><span class="project-label">COMPLETED · BADLAPUR WEST</span>
+            <div class="project-overlay"><h3>Varun Heritage</h3><p>A completed development in Badlapur West.</p><span class="project-status">Completed &amp; handed over</span></div>
+          </article>
+        </div>
+
+        <div class="project-group-heading current-heading animate-on-scroll"><span>02</span><h3>Our current portfolio</h3></div>
+        <div class="project-cards">
+          <article class="project-card animate-on-scroll">
+            <img src="/images/legacy-05.webp" alt="Original portfolio photograph of a residential tower" loading="lazy" />
+            <div class="project-shade"></div><span class="project-label">100% COMPLETE · READY TO MOVE</span>
+            <div class="project-overlay"><h3>Varun Hill Crest</h3><p>A thoughtfully planned residential development opposite Tulsi Signature, Belavali, Badlapur West. Near Cinderella School and Fatima School.</p><span class="project-status">One residential building · Clubhouse · Indoor games · Convenient surroundings · Modern residential planning</span></div>
+          </article>
+          <article class="project-card project-card-right animate-on-scroll">
+            <img src="/images/legacy-06.webp" alt="Original portfolio photograph of a residential address" loading="lazy" />
+            <div class="project-shade"></div><span class="project-label">BADLAPUR WEST · RESIDENTIAL</span>
+            <div class="project-overlay"><h3>Varun Vista</h3><p>Opposite Rani Ma Building, Swami Samarth Math, Rameshwadi, Badlapur (West), Thane 421503. A 5-minute walk to the station.</p><span class="project-status">One residential building · Clubhouse · Indoor games · Convenient surroundings · Modern residential planning</span></div>
+          </article>
+          <article class="project-card animate-on-scroll">
+            <img src="/images/legacy-01.webp" alt="Original portfolio photograph of a home and landscaped surroundings" loading="lazy" />
+            <div class="project-shade"></div><span class="project-label">BADLAPUR WEST · RESIDENTIAL</span>
+            <div class="project-overlay"><h3>Varun Enclave</h3><p>Opposite Narayan Krupa Building, Swami Samarth Math, Rameshwadi, Badlapur (West), Thane 421503. A 5-minute walk to the station.</p><span class="project-status">One residential building · Clubhouse · Indoor games · Convenient surroundings · Modern residential planning</span></div>
+          </article>
+          <article class="project-card project-card-right animate-on-scroll">
+            <img src="/images/legacy-02.webp" alt="Original portfolio photograph from the previous website" loading="lazy" />
+            <div class="project-shade"></div><span class="project-label">BADLAPUR</span>
+            <div class="project-overlay"><h3>Varun Imperia</h3><p>Varun Imperia, Badlapur.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="approach wrap" id="approach" aria-labelledby="approach-title">
+        <div class="section-rule"></div>
+        <div class="section-intro approach-intro">
+          <div><p class="eyebrow">// Our Approach</p><h2 id="approach-title">Creating spaces.<br /><em>Building relationships.</em></h2></div>
+          <p>Led by proprietor Mr. Waman Barku Mhatre, our developments reflect a dedication to workmanship, practical layouts, thoughtful planning and customer satisfaction.</p>
+        </div>
+        <div class="approach-details animate-on-scroll">
+          <div class="approach-copy"><p>We focus on quality construction, transparency and reliability, while creating comfortable residential spaces in convenient locations. Our vision is to create homes people are proud to own and generations are happy to cherish.</p></div>
+          <div class="vision-mission">
+            <article><span>OUR VISION</span><p>To become a trusted name in real estate development by creating quality homes, delivering value and building long-term relationships with our customers.</p></article>
+            <article><span>OUR MISSION</span><p>To develop thoughtfully designed properties with a focus on quality, comfort, reliability and customer satisfaction.</p></article>
+          </div>
+        </div>
+        <div class="strengths animate-on-scroll"><span>QUALITY CONSTRUCTION</span><span>CUSTOMER-FOCUSED</span><span>THOUGHTFUL PLANNING</span><span>TRANSPARENCY &amp; RELIABILITY</span><span>RESIDENTIAL &amp; COMMERCIAL</span><span>CUSTOMER SATISFACTION</span></div>
+      </section>
+
+      <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+        <div class="section-rule"></div>
+        <p class="eyebrow">// Begin a conversation</p>
+        <div class="contact-grid animate-on-scroll">
+          <h2 id="contact-title">Let's build your<br />dream home <em>together.</em></h2>
+          <div class="contact-copy"><p>Whether you are looking for your dream home or a valuable property investment, Varun Builders &amp; Developers welcomes you.</p><a class="contact-link" href="tel:+919004659331">Call us <span>+91 90046 59331</span></a></div>
+        </div>
+      </section>
+    </main>
+
+    <a class="whatsapp-tab" href="https://wa.me/919004659331?text=Hello%20Varun%20Builders%20%26%20Developers%2C%20I%20would%20like%20to%20enquire%20about%20your%20projects." target="_blank" rel="noopener noreferrer" aria-label="Enquire with Varun Builders & Developers on WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 11.8a8.1 8.1 0 0 1-12 7.1L4 20l1.1-4a8.1 8.1 0 1 1 15.1-4.2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.7 8.1c.2-.4.4-.4.7-.4h.5c.2 0 .3.1.4.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.3 0 .5.4.7 1 1.3 1.7 1.7.2.1.4.1.5-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.2.3.4 0 .5-.3 1.1-.7 1.4-.4.4-1 .6-1.6.5-1.2-.2-2.5-.9-3.8-2.1-1.1-1.1-1.8-2.3-2-3.3-.1-.6.1-1.3.5-1.7.2-.2.4-.4.5-.5Z" fill="currentColor"/></svg>
+      <span>Enquire on WhatsApp</span>
+    </a>
+
+    <footer class="site-footer">
+      <div class="wrap footer-main">
+        <div class="footer-brand"><a class="brand" href="#top"><svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M5 39 24 8l19 31M10 39h28M17 39V27h14v12M21 27v12m6-12v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" /></svg><span class="brand-word"><strong>VARUN</strong><small>BUILDERS &amp; DEVELOPERS</small></span></a><p>Building Dreams. Creating Landmarks. Delivering Trust.</p></div>
+        <div class="footer-column"><strong>Pages</strong><a href="#top">Home</a><a href="#projects">Projects</a><a href="#approach">About us</a><a href="#contact">Contact us</a></div>
+        <div class="footer-column footer-contact"><strong>Contact</strong><a href="tel:+919004659331">+91 90046 59331</a><address>S No 97, H No 01, Varun Hill Crest,<br />Jadhav Colony, Belavali,<br />Near Cindrella English Medium School,<br />Badlapur (West), Thane — 421503.</address></div>
+      </div>
+      <div class="wrap footer-bottom"><span>© <span id="current-year">2026</span> Varun Builders &amp; Developers</span><span>Badlapur, Maharashtra</span></div>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
   </body>
-
 </html>
