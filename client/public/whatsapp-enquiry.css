@@ -1,0 +1,54 @@
+.whatsapp-enquiry {
+  position: fixed;
+  z-index: 1000;
+  right: var(--pad);
+  bottom: 24px;
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 10px;
+  padding: 0 18px;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 6px;
+  color: #fff;
+  background: #0b4542;
+  font: 500 12px/1.2 var(--sans);
+  letter-spacing: .04em;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+.whatsapp-enquiry svg { width: 19px; height: 19px; flex: 0 0 auto; color: #d4ad54; }
+.whatsapp-enquiry:hover { background: #202827; border-color: rgba(255,255,255,.55); transform: translateY(-2px); }
+.whatsapp-enquiry:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
+.action-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 22px;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 6px;
+  font: 500 12px/1.2 var(--sans);
+  letter-spacing: .04em;
+  text-decoration: none;
+  transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease;
+}
+.action-button:hover { transform: translateY(-2px); }
+.action-button:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.action-button--dark { background: #202827; color: #fff; }
+.action-button--dark:hover { background: #0b4542; border-color: rgba(255,255,255,.55); color: #fff; }
+.action-button--light { background: rgba(8,44,43,.9); color: #fff; }
+.action-button--light:hover { background: #0b4542; border-color: rgba(255,255,255,.6); color: #fff; }
+.action-button--footer { min-height: 42px; padding: 0 16px; background: rgba(11,69,66,.45); color: #fff; }
+.action-button--footer:hover { background: #0b4542; color: #fff; }
+
+/* Keep the original brand positions ready for the replacement logo asset. */
+.brand-pending { display: block; flex: 0 0 auto; }
+.brand-space { display: block; width: 100%; aspect-ratio: 671 / 226; }
+.vd-footer__brand-space { width: 180px; }
+
+@media (max-width: 700px) {
+  .whatsapp-enquiry { right: 20px; bottom: 20px; min-height: 46px; padding: 0 14px; font-size: 11px; }
+  .whatsapp-enquiry svg { width: 18px; height: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .whatsapp-enquiry { transition: none; } }
