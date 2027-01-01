@@ -1,7 +1,7 @@
 (() => {
   const dots = [...document.querySelectorAll('#heroCarousel .hero-carousel__dot')];
   const slides = [...document.querySelectorAll('.hero-media .hero-carousel__slide')];
-  if (!dots.length || slides.length < 2) return;
+  if (slides.length < 2) return;
 
   const INTERVAL = 2500;
   let index = slides.findIndex(s => s.classList.contains('is-active'));
